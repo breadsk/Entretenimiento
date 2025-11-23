@@ -1,0 +1,21 @@
+CREATE DATABASE entretenimiento;
+USE entretenimiento;
+CREATE TABLE contenidos (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    tipo ENUM('PELICULA', 'SERIE', 'LIBRO', 'VIDEOJUEGO'),
+    titulo VARCHAR(255) NOT NULL,
+    anio INT,
+    genero VARCHAR(100),
+    
+    -- Campos específicos (pueden ser NULL dependiendo del tipo)
+    director VARCHAR(255),
+    duracion_minutos INT,
+    temporadas INT,
+    episodios INT,
+    autor VARCHAR(255),
+    paginas INT,
+    plataforma VARCHAR(100),
+    desarrollador VARCHAR(255),
+    
+    fecha_creacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
